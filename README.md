@@ -2,9 +2,9 @@
 
 系着红围巾的黑猫乘纸船穿越星海，去寻找旧照片里的白猫。
 
-**[下载本地播放兼容版（MP4，76.4 MB）](https://raw.githubusercontent.com/Chen-nq-0/test-work/main/Time-Machine-720p.mp4)** · [下载横向 4:3 封面](https://raw.githubusercontent.com/Chen-nq-0/test-work/main/Time-Machine-Cover.png)
+**[下载本地播放兼容版（MP4，76.4 MB）](https://raw.githubusercontent.com/Chen-nq-0/test-work/main/Time-Machine-720p.mp4)** · [下载竖版 3:4 封面](https://raw.githubusercontent.com/Chen-nq-0/test-work/main/Time-Machine-Cover.png)
 
-![Time Machine 横向封面](./Time-Machine-Cover.png)
+<img src="./Time-Machine-Cover.png" alt="Time Machine 竖版封面" width="480">
 
 ## 完整影片
 
@@ -22,4 +22,4 @@
 
 ## 封面
 
-[横向 4:3 封面（1448 × 1086）](./Time-Machine-Cover.png) · [原 2:1 封面（1920 × 960）](./Time-Machine-Cover-2x1.png)
+[竖版 3:4 封面（1086 × 1448）](./Time-Machine-Cover.png) · [横向 4:3 封面（1448 × 1086）](./Time-Machine-Cover-4x3.png) · [原 2:1 封面（1920 × 960）](./Time-Machine-Cover-2x1.png)
