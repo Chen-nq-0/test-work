@@ -1,15 +1,25 @@
 # Time Machine
 
-![Time Machine 封面](./Time-Machine-Cover.png)
-
 系着红围巾的黑猫乘纸船穿越星海，去寻找旧照片里的白猫。
 
-两版影片均长 **3 分 46 秒**，每秒 24 帧，含完整立体声音轨。
+**[下载本地播放兼容版（MP4，76.4 MB）](https://raw.githubusercontent.com/Chen-nq-0/test-work/main/Time-Machine-720p.mp4)** · [下载横向 4:3 封面](https://raw.githubusercontent.com/Chen-nq-0/test-work/main/Time-Machine-Cover.png)
+
+![Time Machine 横向封面](./Time-Machine-Cover.png)
+
+## 完整影片
+
+三个版本均长 3 分 46 秒，每秒 24 帧，包含完整立体声音轨。
 
 | 下载 | 分辨率 | 文件大小 |
 | --- | --- | ---: |
-| [高清版 MP4](./Time-Machine-1920x960.mp4) | 1920 × 960 | 324 MB |
-| [轻量版 MP4](./Time-Machine-1280x640.mp4) | 1280 × 640 | 76 MB |
-| [封面 PNG](./Time-Machine-Cover.png) | 1920 × 960 | 2.5 MB |
+| [本地播放兼容版](https://raw.githubusercontent.com/Chen-nq-0/test-work/main/Time-Machine-720p.mp4) | 1280 × 720 | 76.4 MB |
+| [高清宽银幕版](https://media.githubusercontent.com/media/Chen-nq-0/test-work/main/Time-Machine-1920x960.mp4) | 1920 × 960 | 323.9 MB |
+| [轻量宽银幕版](https://media.githubusercontent.com/media/Chen-nq-0/test-work/main/Time-Machine-1280x640.mp4) | 1280 × 640 | 76.5 MB |
 
-点击文件名，再选择 **Download raw file** 下载原文件。视频通过 Git LFS 保存，下载后可以用 [SHA-256 校验表](./SHA256SUMS.txt) 核对文件完整性。
+如果本地播放器提示文件损坏，建议先下载 `Time-Machine-720p.mp4`。兼容版使用 H.264 Constrained Baseline 和 AAC-LC，画面上下留黑边以保留完整宽银幕构图。文件大小为 76,402,809 字节，下载无需 Git LFS。
+
+两版宽银幕视频通过 Git LFS 存储。如果从仓库 ZIP 中解压出的 MP4 只有几百字节，请直接使用上表下载。可通过 [SHA-256 校验表](./SHA256SUMS.txt) 核对文件完整性。
+
+## 封面
+
+[横向 4:3 封面（1448 × 1086）](./Time-Machine-Cover.png) · [原 2:1 封面（1920 × 960）](./Time-Machine-Cover-2x1.png)
